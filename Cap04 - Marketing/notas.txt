@@ -1,0 +1,6 @@
+Dicionário
+recência -> dias desde a última compra
+
+Aprendizado
+- Uso de mais de uma página no dashboard
+- Dashboard (on-line) != Relatório (off-line)
