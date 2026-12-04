@@ -10,12 +10,17 @@ R: APAC, EU, US
 todos os meses. Mostre um indicador (KPI – Key Performance Indicator) com o valor
 médio de venda. A empresa ficou abaixo ou acima da meta no mês de Abril/2014?
 R: A empresa ficou abaxo da média, não só em abril 2014, mas o ano inteiro.
+Método: Gráfico de Colunas Empilhadas em conjuto com Segmentação de Dados relacionado ao Ano.
+Aprendizado: Existe um gráfico de indicador no power BI, em que se é possível estabelecer um valor de alcance.
 
 4- Considere que o lucro é equivalente a: valor venda - custo envio. Qual categoria de
 produto apresentou maior lucro médio.
 R: Tecnologia.
 Método: usei AVERAGEX em DAX, para calcular a média dessa doferença.
-Aprendizado: Average só funciona com uma coluna, enquanto AVERAGEX passa em linha por linha para retornar a média entre mais de 1 coluna.
+Aprendizado: AVERAGE só funciona com uma coluna, enquanto AVERAGEX passa em linha por linha, realizando a operação aritmética, para retornar a média entre mais de 1 coluna; É possível adicionar uma coluna, que funciona melhor com operações linha a linha do que um método, que é um valor geral. Além de obter a possibilidade de analisar cada linha visualmente.
 
 5- Qual foi o comportamento da margem de lucro ao longo do tempo? Considere a
 margem de lucro como o lucro dividido pelo valor venda.
+r: De 2011.
+Método: usei DIVIDE() entre a medida Lucro, criada anteriormente, e a soma de Venda[Valor Venda], ou seja a SUM().
+Aprendizado: Métodos não usam referência de tabela antes do nome.
