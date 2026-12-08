@@ -4,3 +4,7 @@ recência -> dias desde a última compra
 Aprendizado
 - Uso de mais de uma página no dashboard
 - Dashboard (on-line) != Relatório (off-line)
+- SUMX em DAX para uir valores de diferentes colunas em uma medida.
+
+Entender
+- Escala logaritmica
