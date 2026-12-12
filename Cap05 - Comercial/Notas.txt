@@ -1,1 +1,6 @@
 Narrativa inteligênte permite a contrução de um resumo, em comunicação escrita, sobre o dashboard.
+
+Principais Influenciadores: PBI faz análise e verifica qual entidade (Explicar por) demonstra acréscimo ou decréscimo em outra categoria (Analisar)
+- Interessante ter um gráfico de Barras pra acompanhar esse gráfico, ajuda na interpretação.
+
+O Gráfico de Faixas divide a categoria do eixo X, em diversas subcategorias/legendas, mostrando suas variações em cada elemento
